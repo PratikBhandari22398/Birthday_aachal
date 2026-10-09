@@ -1,0 +1,5 @@
+Hey! Place your audio files here:
+1. "birthday_song.mp3" - Romantic piano / background music for the surprise.
+2. "pop.mp3" - Balloon pop sound effect.
+
+Make sure the file names match exactly.
