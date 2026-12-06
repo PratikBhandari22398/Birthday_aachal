@@ -23,7 +23,7 @@ export default function HomePage() {
   ]
 
   return (
-    <main className="min-h-screen bg-gradient-to-tr from-rose-950/40 via-black to-rose-950/40 overflow-hidden relative">
+    <main className="min-h-screen bg-gradient-to-tr from-red-950/40 via-black to-rose-950/40 overflow-hidden relative">
       {/* Audio Player for Background Music */}
       <AudioPlayer />
 

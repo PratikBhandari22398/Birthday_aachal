@@ -6,7 +6,7 @@ import confetti from "canvas-confetti"
 import GradientButton from "../GradientButton"
 import { ArrowRight, Flame, Mic } from "lucide-react"
 
-const confettiColors = ["#FF3CAC", "#F687B3", "#D8B4FE", "#C084FC", "#F472B6"];
+const confettiColors = ["#EF4444", "#F43F5E", "#FB7185", "#FDA4AF", "#FBBF24"];
 
 export default function CakeScreen({ onNext }) {
   const [candleState, setCandleState] = useState("unlit")
@@ -148,11 +148,11 @@ export default function CakeScreen({ onNext }) {
             animate={{ opacity: 1, scale: 1 }}
             className="absolute top-10 w-full text-center px-4"
           >
-            <h2 className="text-4xl md:text-6xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-violet-400 via-fuchsia-400 to-pink-400 drop-shadow leading-tight"
-              style={{ filter: "drop-shadow(0 0 20px rgba(255,105,180,0.4))" }}>
-              Happy Birthday, Pranjal!
+            <h2 className="text-4xl md:text-6xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-red-400 via-rose-400 to-pink-400 drop-shadow leading-tight"
+              style={{ filter: "drop-shadow(0 0 22px rgba(239,68,68,0.45))" }}>
+              Happy Birthday, Aachal!
             </h2>
-            <p className="text-pink-100/90 mt-2 text-sm md:text-base">May all your wishes come true! 💜</p>
+            <p className="text-rose-100/90 mt-2 text-sm md:text-base">May all your wishes come true! ❤️</p>
           </motion.div>
         )}
       </AnimatePresence>

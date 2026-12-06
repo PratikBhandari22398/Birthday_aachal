@@ -7,7 +7,7 @@ const kalam = Kalam({
 });
 
 export const metadata = {
-  title: "Happy Birthday Pranjal! 🎂✨",
+  title: "Happy Birthday Aachal! 🎂✨",
   description: "Celebrate your special day with joy and happiness!",
 };
 

@@ -13,13 +13,13 @@ export default function IntroScreen({ onNext }) {
                     className="w-[140px] md:w-[180px]  object-cover"
                 />
 
-                    <h1 className="text-pretty text-4xl md:text-6xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-violet-400 via-fuchsia-400 to-purple-400 drop-shadow leading-tight"
+                    <h1 className="text-pretty text-4xl md:text-6xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-red-400 via-rose-400 to-pink-400 drop-shadow leading-tight"
                         style={{
-                            filter: "drop-shadow(0 0 20px rgba(168,85,247,0.4))",
+                            filter: "drop-shadow(0 0 22px rgba(239,68,68,0.45))",
                         }}>
-                        Our Cutiepie, Pranjal was born today, 19 years ago! 💜
+                        Our Cutiepie, Aachal was born today, 19 years ago! ❤️
                     </h1>
-                    <p className="mt-4 text-lg md:text-xl text-purple-200">Yes, it’s YOU! A little surprise awaits... ✨</p>
+                    <p className="mt-4 text-lg md:text-xl text-rose-200">Yes, it’s YOU! A little surprise awaits... ✨</p>
 
                 <div className="mt-8">
                     <GradientButton

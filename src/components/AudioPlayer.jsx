@@ -13,7 +13,7 @@ function MusicNotesParticles() {
   if (!isMounted) return null;
 
   const particles = Array.from({ length: 16 }).map((_, i) => {
-    const chars = ["🎶", "🎵", "💜", "✨"];
+    const chars = ["🎶", "🎵", "❤️", "✨"];
     const char = chars[i % chars.length];
     const left = (i * 6.5) + (Math.random() * 3);
     const delay = Math.random() * 6;
@@ -47,7 +47,7 @@ function MusicNotesParticles() {
             delay: p.delay,
             ease: "linear"
           }}
-          className="absolute select-none pointer-events-none text-purple-300 drop-shadow-[0_0_10px_rgba(168,85,247,0.4)]"
+          className="absolute select-none pointer-events-none text-red-400 drop-shadow-[0_0_10px_rgba(239,68,68,0.55)]"
           style={{ fontSize: "1.2rem" }}
         >
           {p.char}
@@ -118,7 +118,7 @@ export default function AudioPlayer() {
           whileHover={{ scale: 1.08 }}
           whileTap={{ scale: 0.95 }}
           onClick={togglePlay}
-          className="p-3 bg-pink-500/25 backdrop-blur-md border border-pink-400/30 rounded-full text-pink-300 shadow-[0_0_15px_rgba(236,72,153,0.3)] flex items-center justify-center gap-2 transition-all hover:bg-pink-500/35 cursor-pointer"
+          className="p-3 bg-red-500/25 backdrop-blur-md border border-red-400/35 rounded-full text-red-200 shadow-[0_0_18px_rgba(239,68,68,0.35)] flex items-center justify-center gap-2 transition-all hover:bg-red-500/35 cursor-pointer"
         >
           {isPlaying ? (
             <>
